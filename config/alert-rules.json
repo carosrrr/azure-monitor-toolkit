@@ -1,0 +1,46 @@
+{
+  "vm_alerts": [
+    {
+      "name_suffix": "cpu-high",
+      "metric": "Percentage CPU",
+      "operator": "GreaterThan",
+      "threshold": 80,
+      "aggregation": "Average",
+      "severity": 2,
+      "window_minutes": 5,
+      "description": "CPU usage above 80% for 5 minutes"
+    },
+    {
+      "name_suffix": "cpu-critical",
+      "metric": "Percentage CPU",
+      "operator": "GreaterThan",
+      "threshold": 95,
+      "aggregation": "Average",
+      "severity": 1,
+      "window_minutes": 5,
+      "description": "CPU usage above 95% for 5 minutes"
+    }
+  ],
+  "storage_alerts": [
+    {
+      "name_suffix": "latency",
+      "metric": "SuccessE2ELatency",
+      "operator": "GreaterThan",
+      "threshold": 1000,
+      "aggregation": "Average",
+      "severity": 2,
+      "window_minutes": 5,
+      "description": "End-to-end latency above 1000ms"
+    },
+    {
+      "name_suffix": "availability",
+      "metric": "Availability",
+      "operator": "LessThan",
+      "threshold": 99.9,
+      "aggregation": "Average",
+      "severity": 1,
+      "window_minutes": 5,
+      "description": "Availability dropped below 99.9%"
+    }
+  ]
+}
